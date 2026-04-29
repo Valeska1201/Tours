@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Los Mejores Tours por Viñedos de Chile</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── NAVIGATION ── -->
+  <nav id="mainNav">
+    <a href="#" class="nav-logo">🍷 ViñedosChile</a>
+    <ul class="nav-links">
+      <li><a href="#tours">Tours</a></li>
+      <li><a href="#experience">Experiencia</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HERO + CARRUSEL ── -->
+  <header class="hero">
+    <div class="carousel" aria-label="Imágenes de viñedos chilenos">
+      <div class="carousel-track">
+        <div class="carousel-slide" role="img" aria-label="Valle del Maipo"></div>
+        <div class="carousel-slide" role="img" aria-label="Valle de Colchagua"></div>
+        <div class="carousel-slide" role="img" aria-label="Valle de Casablanca"></div>
+        <div class="carousel-slide" role="img" aria-label="Valle del Aconcagua"></div>
+        <div class="carousel-slide" role="img" aria-label="Valle del Bío Bío"></div>
+      </div>
+    </div>
+
+    <div class="carousel-dots" aria-hidden="true">
+      <span class="dot active" onclick="goToSlide(0)"></span>
+      <span class="dot" onclick="goToSlide(1)"></span>
+      <span class="dot" onclick="goToSlide(2)"></span>
+      <span class="dot" onclick="goToSlide(3)"></span>
+      <span class="dot" onclick="goToSlide(4)"></span>
+    </div>
+
+    <div class="hero-content">
+      <span class="hero-eyebrow">Rutas del Vino · Chile</span>
+      <h1 class="hero-title">
+        Los Mejores Tours por
+        <em>Viñedos de Chile</em>
+      </h1>
+      <div class="hero-divider"></div>
+      <p class="hero-sub">Descubre los valles más legendarios bajo el sol andino</p>
+      <a href="#tours" class="hero-cta">Reservar mi experiencia</a>
+    </div>
+  </header>
+
+  <!-- ── TOUR CARDS ── -->
+  <section id="tours">
+    <div class="tours-header">
+      <span class="section-label">Nuestros Tours</span>
+      <h2 class="section-title">Viñedos <em>Insignia</em> de Chile</h2>
+      <div class="gold-rule"></div>
+      <p style="font-size:.92rem; color:var(--warm-gray); max-width:600px; line-height:1.8;">
+        Seleccionamos las bodegas más emblemáticas de cada valle para ofrecerte una experiencia única de enoturismo, con catas guiadas, maridajes y vistas incomparables.
+      </p>
+    </div>
+
+    <div class="tours-grid">
+
+      <!-- Card 1: Concha y Toro -->
+      <article class="tour-card">
+        <div class="card-image valle-maipo">
+          <span class="card-badge">Más Popular</span>
+          <span class="card-valley-name">Valle del Maipo</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-winery">Viña Concha y Toro</h3>
+          <div class="card-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              Pirque, RM
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+              5 horas
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+              Máx. 20 pax
+            </span>
+          </div>
+          <p class="card-desc">Visita la bodega más grande de América Latina. Recorre sus históricas cuevas iluminadas a vela, el parque centenario y cata 3 varietales premium con sommelier certificado.</p>
+          <p class="card-price">$85.000 CLP <span>/ persona</span></p>
+
+          <button class="btn-itinerary" onclick="toggleItinerary(this)">
+            <svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
+            Ver itinerario y comidas
+            <span class="itinerary-arrow">▼</span>
+          </button>
+          <div class="itinerary-detail">
+            <div class="itinerary-section">
+              <h4 class="itinerary-heading">🗓 Itinerario</h4>
+              <ul class="itinerary-timeline">
+                <li><span class="timeline-hour">09:00</span> Recepción y bienvenida con espumante</li>
+                <li><span class="timeline-hour">09:30</span> Recorrido por viñedos y parque centenario</li>
+                <li><span class="timeline-hour">10:30</span> Visita a las cuevas históricas del Casillero del Diablo</li>
+                <li><span class="timeline-hour">11:30</span> Cata guiada de 3 varietales premium con sommelier</li>
+                <li><span class="timeline-hour">12:30</span> Almuerzo maridaje en terraza panorámica</li>
+                <li><span class="timeline-hour">14:00</span> Cierre y entrega de obsequio</li>
+              </ul>
+            </div>
+            <div class="itinerary-section">
+              <h4 class="itinerary-heading">🍽 Comidas incluidas</h4>
+              <div class="meals-grid">
+                <div class="meal-item">
+                  <span class="meal-icon">🥂</span>
+                  <div><strong>Bienvenida</strong><p>Copa de espumante Brut con canapés de queso de cabra</p></div>
+                </div>
+                <div class="meal-item">
+                  <span class="meal-icon">🥗</span>
+                  <div><strong>Almuerzo</strong><p>Ensalada mediterránea, filete de salmón a la parrilla con reducción de Cabernet, postre de mousse de chocolate</p></div>
+                </div>
+                <div class="meal-item">
+                  <span class="meal-icon">🧀</span>
+                  <div><strong>Degustación</strong><p>Tabla de quesos maduros y frutos secos maridados con Carmenère Reserva</p></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-form">
+            <p class="form-title">✦ Reserva tu entrada</p>
+            <form onsubmit="submitForm(event, this)" novalidate>
+              <div class="form-grid">
+                <div class="form-group full">
+                  <label for="nombre-ct">Nombre completo</label>
+                  <input type="text" id="nombre-ct" placeholder="Ej: María González" required />
+                </div>
+                <div class="form-group">
+                  <label for="rut-ct">RUT</label>
+                  <input type="text" id="rut-ct" placeholder="12.345.678-9" required />
+                </div>
+                <div class="form-group">
+                  <label for="tel-ct">Teléfono</label>
+                  <input type="tel" id="tel-ct" placeholder="+56 9 XXXX XXXX" required />
+                </div>
+                <div class="form-group full">
+                  <label for="email-ct">Correo electrónico</label>
+                  <input type="email" id="email-ct" placeholder="correo@ejemplo.com" required />
+                </div>
+                <div class="form-group full">
+                  <label for="fecha-ct">Fecha y horario disponible</label>
+                  <select class="fecha-tour" id="fecha-ct" data-tour="concha-y-toro" required>
+                    <option value="" disabled selected>Cargando fechas…</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="btn-reserve">Reservar ahora</button>
+            </form>
+            <div class="form-duplicate">
+              <div class="duplicate-icon">⚠️</div>
+              <p>Ya tienes una reserva agendada en <strong class="duplicate-tour-name"></strong></p>
+              <p class="duplicate-info">📅 <span class="duplicate-date"></span></p>
+              <p class="duplicate-info">🪪 RUT: <span class="duplicate-rut"></span></p>
+              <p class="duplicate-hint">Cada persona solo puede reservar un tour a la vez. Si deseas cambiar tu reserva, contáctanos.</p>
+            </div>
+            <div class="form-success"><p>🍷 ¡Reserva confirmada! Te enviaremos los detalles a tu correo.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2: Montes -->
+      <article class="tour-card">
+        <div class="card-image valle-colchagua">
+          <span class="card-badge">Boutique</span>
+          <span class="card-valley-name">Valle de Colchagua</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-winery">Viña Montes</h3>
+          <div class="card-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              Marchihue
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+              6 horas
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+              Máx. 12 pax
+            </span>
+          </div>
+          <p class="card-desc">Arquitectura de vanguardia rodeada de viñas en anfiteatro natural. Conoce la bodega subterránea de gravedad donde reposa el legendario Folly, y degusta 4 vinos icónicos.</p>
+          <p class="card-price">$120.000 CLP <span>/ persona</span></p>
+
+          <button class="btn-itinerary" onclick="toggleItinerary(this)">
+            <svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
+            Ver itinerario y comidas
+            <span class="itinerary-arrow">▼</span>
+          </button>
+          <div class="itinerary-detail">
+            <div class="itinerary-section">
+              <h4 class="itinerary-heading">🗓 Itinerario</h4>
+              <ul class="itinerary-timeline">
+                <li><span class="timeline-hour">08:30</span> Salida desde Santiago en transporte privado</li>
+                <li><span class="timeline-hour">10:00</span> Llegada y bienvenida con Sauvignon Blanc frío</li>
+                <li><span class="timeline-hour">10:30</span> Tour por viñedos en anfiteatro natural</li>
+                <li><span class="timeline-hour">11:30</span> Visita a la bodega subterránea de gravedad</li>
+                <li><span class="timeline-hour">12:30</span> Cata exclusiva de 4 vinos icónicos (incluye Folly)</li>
+                <li><span class="timeline-hour">13:30</span> Almuerzo gourmet de 4 tiempos maridado</li>
+                <li><span class="timeline-hour">15:00</span> Regreso a Santiago</li>
+              </ul>
+            </div>
+            <div class="itinerary-section">
+              <h4 class="itinerary-heading">🍽 Comidas incluidas</h4>
+              <div class="meals-grid">
+                <div class="meal-item">
+                  <span class="meal-icon">🥂</span>
+                  <div><strong>Bienvenida</strong><p>Sauvignon Blanc con bruschetta de tomate confitado</p></div>
+                </div>
+                <div class="meal-item">
+                  <span class="meal-icon">🍖</span>
+                  <div><strong>Almuerzo gourmet</strong><p>Carpaccio de res, risotto de hongos silvestres, lomo de cordero al Malbec, tiramisú de frutos rojos</p></div>
+                </div>
+                <div class="meal-item">
+                  <span class="meal-icon">🍫</span>
+                  <div><strong>Maridaje dulce</strong><p>Chocolates artesanales con Late Harvest</p></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-form">
+            <p class="form-title">✦ Reserva tu entrada</p>
+            <form onsubmit="submitForm(event, this)" novalidate>
+              <div class="form-grid">
+                <div class="form-group full">
+                  <label>Nombre completo</label>
+                  <input type="text" placeholder="Ej: Carlos Pérez" required />
+                </div>
+                <div class="form-group">
+                  <label>RUT</label>
+                  <input type="text" placeholder="12.345.678-9" required />
+                </div>
+                <div class="form-group">
+                  <label>Teléfono</label>
+                  <input type="tel" placeholder="+56 9 XXXX XXXX" required />
+                </div>
+                <div class="form-group full">
+                  <label>Correo electrónico</label>
+                  <input type="email" placeholder="correo@ejemplo.com" required />
+                </div>
+                <div class="form-group full">
+                  <label>Fecha y horario disponible</label>
+                  <select class="fecha-tour" data-tour="montes" required>
+                    <option value="" disabled selected>Cargando fechas…</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="btn-reserve">Reservar ahora</button>
+            </form>
+            <div class="form-duplicate">
+              <div class="duplicate-icon">⚠️</div>
+              <p>Ya tienes una reserva agendada en <strong class="duplicate-tour-name"></strong></p>
+              <p class="duplicate-info">📅 <span class="duplicate-date"></span></p>
+              <p class="duplicate-info">🪪 RUT: <span class="duplicate-rut"></span></p>
+              <p class="duplicate-hint">Cada persona solo puede reservar un tour a la vez. Si deseas cambiar tu reserva, contáctanos.</p>
+            </div>
+            <div class="form-success"><p>🍷 ¡Reserva confirmada! Te enviaremos los detalles a tu correo.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3: Casas del Bosque -->
+      <article class="tour-card">
+        <div class="card-image valle-casablanca">
+          <span class="card-badge">Vinos Blancos</span>
+          <span class="card-valley-name">Valle de Casablanca</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-winery">Casas del Bosque</h3>
+          <div class="card-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              Casablanca
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+              4 horas
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+              Máx. 16 pax
+            </span>
+          </div>
+          <p class="card-desc">El paraíso del Sauvignon Blanc y Pinot Noir. Tours matutinos con nieblas costeras y almuerzo maridaje en el restaurante estrella. Vista panorámica al valle nublado.</p>
+          <p class="card-price">$95.000 CLP <span>/ persona</span></p>
+
+          <button class="btn-itinerary" onclick="toggleItinerary(this)">
+            <svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
+            Ver itinerario y comidas
+            <span class="itinerary-arrow">▼</span>
+          </button>
+          <div class="itinerary-detail">
+            <div class="itinerary-section">
+              <h4 class="itinerary-heading">🗓 Itinerario</h4>
+              <ul class="itinerary-timeline">
+                <li><span class="timeline-hour">08:00</span> Recogida en punto de encuentro en Valparaíso</li>
+                <li><span class="timeline-hour">08:45</span> Llegada al valle entre la niebla costera</li>
+                <li><span class="timeline-hour">09:00</span> Paseo matutino por viñedos de Sauvignon Blanc</li>
+                <li><span class="timeline-hour">10:00</span> Taller de aromas y cata de 3 blancos frescos</li>
+                <li><span class="timeline-hour">11:00</span> Almuerzo maridaje en restaurante de la viña</li>
+                <li><span class="timeline-hour">12:30</span> Despedida con vista panorámica al valle</li>
+              </ul>
+            </div>
+            <div class="itinerary-section">
+              <h4 class="itinerary-heading">🍽 Comidas incluidas</h4>
+              <div class="meals-grid">
+                <div class="meal-item">
+                  <span class="meal-icon">☕</span>
+                  <div><strong>Desayuno ligero</strong><p>Café de origen, croissants tibios y mermelada de damasco casera</p></div>
+                </div>
+                <div class="meal-item">
+                  <span class="meal-icon">🐟</span>
+                  <div><strong>Almuerzo costero</strong><p>Ceviche de reineta, corvina a la mantequilla de hierbas con puré trufado, crème brûlée de lavanda</p></div>
+                </div>
+                <div class="meal-item">
+                  <span class="meal-icon">🍷</span>
+                  <div><strong>Cata</strong><p>Sauvignon Blanc, Chardonnay Reserva y Pinot Noir rosado</p></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-form">
+            <p class="form-title">✦ Reserva tu entrada</p>
+            <form onsubmit="submitForm(event, this)" novalidate>
+              <div class="form-grid">
+                <div class="form-group full">
+                  <label>Nombre completo</label>
+                  <input type="text" placeholder="Ej: Ana Soto" required />
+                </div>
+                <div class="form-group">
+                  <label>RUT</label>
+                  <input type="text" placeholder="12.345.678-9" required />
+                </div>
+                <div class="form-group">
+                  <label>Teléfono</label>
+                  <input type="tel" placeholder="+56 9 XXXX XXXX" required />
+                </div>
+                <div class="form-group full">
+                  <label>Correo electrónico</label>
+                  <input type="email" placeholder="correo@ejemplo.com" required />
+                </div>
+                <div class="form-group full">
+                  <label>Fecha y horario disponible</label>
+                  <select class="fecha-tour" data-tour="casas-del-bosque" required>
+                    <option value="" disabled selected>Cargando fechas…</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="btn-reserve">Reservar ahora</button>
+            </form>
+            <div class="form-duplicate">
+              <div class="duplicate-icon">⚠️</div>
+              <p>Ya tienes una reserva agendada en <strong class="duplicate-tour-name"></strong></p>
+              <p class="duplicate-info">📅 <span class="duplicate-date"></span></p>
+              <p class="duplicate-info">🪪 RUT: <span class="duplicate-rut"></span></p>
+              <p class="duplicate-hint">Cada persona solo puede reservar un tour a la vez. Si deseas cambiar tu reserva, contáctanos.</p>
+            </div>
+            <div class="form-success"><p>🍷 ¡Reserva confirmada! Te enviaremos los detalles a tu correo.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 4: Errazuriz -->
+      <article class="tour-card">
+        <div class="card-image valle-aconcagua">
+          <span class="card-badge">Premium</span>
+          <span class="card-valley-name">Valle del Aconcagua</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-winery">Viña Errázuriz</h3>
+          <div class="card-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              Panquehue
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+              7 horas
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+              Máx. 10 pax
+            </span>
+          </div>
+          <p class="card-desc">150 años de historia familiar en el corazón del Aconcagua. Degustación vertical del Don Maximiano Founder's Reserve con maridaje gourmet y vista a los Andes nevados.</p>
+          <p class="card-price">$150.000 CLP <span>/ persona</span></p>
+
+          <button class="btn-itinerary" onclick="toggleItinerary(this)">
+            <svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
+            Ver itinerario y comidas
+            <span class="itinerary-arrow">▼</span>
+          </button>
+          <div class="itinerary-detail">
+            <div class="itinerary-section">
+              <h4 class="itinerary-heading">🗓 Itinerario</h4>
+              <ul class="itinerary-timeline">
+                <li><span class="timeline-hour">08:00</span> Traslado privado desde Santiago al valle</li>
+                <li><span class="timeline-hour">09:30</span> Bienvenida con espumante en la terraza andina</li>
+                <li><span class="timeline-hour">10:00</span> Recorrido histórico: 150 años de tradición familiar</li>
+                <li><span class="timeline-hour">11:00</span> Visita a barricas y sala de envejecimiento</li>
+                <li><span class="timeline-hour">12:00</span> Degustación vertical del Don Maximiano Founder's Reserve</li>
+                <li><span class="timeline-hour">13:00</span> Almuerzo gourmet de 5 tiempos con maridaje premium</li>
+                <li><span class="timeline-hour">15:00</span> Paseo por jardines con vista a los Andes nevados</li>
+                <li><span class="timeline-hour">15:30</span> Regreso a Santiago</li>
+              </ul>
+            </div>
+            <div class="itinerary-section">
+              <h4 class="itinerary-heading">🍽 Comidas incluidas</h4>
+              <div class="meals-grid">
+                <div class="meal-item">
+                  <span class="meal-icon">🥂</span>
+                  <div><strong>Bienvenida</strong><p>Espumante Extra Brut con tabla de jamón serrano y aceitunas</p></div>
+                </div>
+                <div class="meal-item">
+                  <span class="meal-icon">🥩</span>
+                  <div><strong>Almuerzo 5 tiempos</strong><p>Amuse-bouche, tartar de atún, ravioles de centolla, filete wagyu a la brasa con reducción de Syrah, soufflé de chocolate</p></div>
+                </div>
+                <div class="meal-item">
+                  <span class="meal-icon">🍷</span>
+                  <div><strong>Degustación vertical</strong><p>Don Maximiano añadas 2015, 2017 y 2019 con quesos maduros</p></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-form">
+            <p class="form-title">✦ Reserva tu entrada</p>
+            <form onsubmit="submitForm(event, this)" novalidate>
+              <div class="form-grid">
+                <div class="form-group full">
+                  <label>Nombre completo</label>
+                  <input type="text" placeholder="Ej: Roberto Díaz" required />
+                </div>
+                <div class="form-group">
+                  <label>RUT</label>
+                  <input type="text" placeholder="12.345.678-9" required />
+                </div>
+                <div class="form-group">
+                  <label>Teléfono</label>
+                  <input type="tel" placeholder="+56 9 XXXX XXXX" required />
+                </div>
+                <div class="form-group full">
+                  <label>Correo electrónico</label>
+                  <input type="email" placeholder="correo@ejemplo.com" required />
+                </div>
+                <div class="form-group full">
+                  <label>Fecha y horario disponible</label>
+                  <select class="fecha-tour" data-tour="errazuriz" required>
+                    <option value="" disabled selected>Cargando fechas…</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="btn-reserve">Reservar ahora</button>
+            </form>
+            <div class="form-duplicate">
+              <div class="duplicate-icon">⚠️</div>
+              <p>Ya tienes una reserva agendada en <strong class="duplicate-tour-name"></strong></p>
+              <p class="duplicate-info">📅 <span class="duplicate-date"></span></p>
+              <p class="duplicate-info">🪪 RUT: <span class="duplicate-rut"></span></p>
+              <p class="duplicate-hint">Cada persona solo puede reservar un tour a la vez. Si deseas cambiar tu reserva, contáctanos.</p>
+            </div>
+            <div class="form-success"><p>🍷 ¡Reserva confirmada! Te enviaremos los detalles a tu correo.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 5: Lapostolle -->
+      <article class="tour-card">
+        <div class="card-image valle-rapel">
+          <span class="card-badge">Exclusivo</span>
+          <span class="card-valley-name">Valle de Rapel</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-winery">Lapostolle · Clos Apalta</h3>
+          <div class="card-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              Santa Cruz
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+              Todo el día
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+              Máx. 8 pax
+            </span>
+          </div>
+          <p class="card-desc">Bodega circular de 4 niveles construida en anfiteatro natural. Cata el vino chileno mejor puntuado en la historia (Clos Apalta 2005). Experiencia completamente privada con chef.</p>
+          <p class="card-price">$220.000 CLP <span>/ persona</span></p>
+
+          <button class="btn-itinerary" onclick="toggleItinerary(this)">
+            <svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
+            Ver itinerario y comidas
+            <span class="itinerary-arrow">▼</span>
+          </button>
+          <div class="itinerary-detail">
+            <div class="itinerary-section">
+              <h4 class="itinerary-heading">🗓 Itinerario</h4>
+              <ul class="itinerary-timeline">
+                <li><span class="timeline-hour">07:30</span> Traslado exclusivo desde hotel en Santiago</li>
+                <li><span class="timeline-hour">09:30</span> Arribo y recepción privada con champagne francés</li>
+                <li><span class="timeline-hour">10:00</span> Tour privado por la bodega circular de 4 niveles</li>
+                <li><span class="timeline-hour">11:00</span> Sala de barricas: historia del Clos Apalta 2005</li>
+                <li><span class="timeline-hour">12:00</span> Cata ultra-premium: 5 cosechas icónicas con enólogo</li>
+                <li><span class="timeline-hour">13:30</span> Almuerzo privado de 6 tiempos preparado por chef residente</li>
+                <li><span class="timeline-hour">15:30</span> Paseo a caballo por los viñedos del anfiteatro</li>
+                <li><span class="timeline-hour">17:00</span> Sunset con copa de despedida y regreso</li>
+              </ul>
+            </div>
+            <div class="itinerary-section">
+              <h4 class="itinerary-heading">🍽 Comidas incluidas</h4>
+              <div class="meals-grid">
+                <div class="meal-item">
+                  <span class="meal-icon">🍾</span>
+                  <div><strong>Recepción VIP</strong><p>Champagne Krug con ostras frescas y blinis de salmón</p></div>
+                </div>
+                <div class="meal-item">
+                  <span class="meal-icon">🦞</span>
+                  <div><strong>Almuerzo privado 6 tiempos</strong><p>Consomé de hongos, vieira dorada, bogavante grillé, pato confitado con cereza, lomo de ciervo al Clos Apalta, fondant de chocolate con helado de vainilla</p></div>
+                </div>
+                <div class="meal-item">
+                  <span class="meal-icon">🌅</span>
+                  <div><strong>Sunset</strong><p>Tabla de charcutería premium con copa de Clos Apalta Gran Reserva</p></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-form">
+            <p class="form-title">✦ Reserva tu entrada</p>
+            <form onsubmit="submitForm(event, this)" novalidate>
+              <div class="form-grid">
+                <div class="form-group full">
+                  <label>Nombre completo</label>
+                  <input type="text" placeholder="Ej: Valentina Ruiz" required />
+                </div>
+                <div class="form-group">
+                  <label>RUT</label>
+                  <input type="text" placeholder="12.345.678-9" required />
+                </div>
+                <div class="form-group">
+                  <label>Teléfono</label>
+                  <input type="tel" placeholder="+56 9 XXXX XXXX" required />
+                </div>
+                <div class="form-group full">
+                  <label>Correo electrónico</label>
+                  <input type="email" placeholder="correo@ejemplo.com" required />
+                </div>
+                <div class="form-group full">
+                  <label>Fecha y horario disponible</label>
+                  <select class="fecha-tour" data-tour="lapostolle" required>
+                    <option value="" disabled selected>Cargando fechas…</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="btn-reserve">Reservar ahora</button>
+            </form>
+            <div class="form-duplicate">
+              <div class="duplicate-icon">⚠️</div>
+              <p>Ya tienes una reserva agendada en <strong class="duplicate-tour-name"></strong></p>
+              <p class="duplicate-info">📅 <span class="duplicate-date"></span></p>
+              <p class="duplicate-info">🪪 RUT: <span class="duplicate-rut"></span></p>
+              <p class="duplicate-hint">Cada persona solo puede reservar un tour a la vez. Si deseas cambiar tu reserva, contáctanos.</p>
+            </div>
+            <div class="form-success"><p>🍷 ¡Reserva confirmada! Te enviaremos los detalles a tu correo.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 6: Gillmore -->
+      <article class="tour-card">
+        <div class="card-image valle-bio">
+          <span class="card-badge">Orgánico</span>
+          <span class="card-valley-name">Valle del Maule</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-winery">Viña Gillmore</h3>
+          <div class="card-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              San Javier, Maule
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+              5.5 horas
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+              Máx. 14 pax
+            </span>
+          </div>
+          <p class="card-desc">Producción orgánica y biodinámica en el corazón del Maule. Recorre los viñedos en bicicleta, cosecha tus propias uvas de cepa Carignan centenaria y elabora tu propio blend.</p>
+          <p class="card-price">$75.000 CLP <span>/ persona</span></p>
+
+          <button class="btn-itinerary" onclick="toggleItinerary(this)">
+            <svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
+            Ver itinerario y comidas
+            <span class="itinerary-arrow">▼</span>
+          </button>
+          <div class="itinerary-detail">
+            <div class="itinerary-section">
+              <h4 class="itinerary-heading">🗓 Itinerario</h4>
+              <ul class="itinerary-timeline">
+                <li><span class="timeline-hour">09:00</span> Bienvenida y desayuno campestre orgánico</li>
+                <li><span class="timeline-hour">09:45</span> Paseo en bicicleta por viñedos de Carignan centenario</li>
+                <li><span class="timeline-hour">10:45</span> Cosecha participativa de uvas (según temporada)</li>
+                <li><span class="timeline-hour">11:30</span> Taller de blending: crea tu propio vino</li>
+                <li><span class="timeline-hour">12:30</span> Almuerzo orgánico campestre al aire libre</li>
+                <li><span class="timeline-hour">14:00</span> Cata de 3 vinos biodinámicos con el enólogo</li>
+                <li><span class="timeline-hour">14:30</span> Cierre y entrega de botella personalizada</li>
+              </ul>
+            </div>
+            <div class="itinerary-section">
+              <h4 class="itinerary-heading">🍽 Comidas incluidas</h4>
+              <div class="meals-grid">
+                <div class="meal-item">
+                  <span class="meal-icon">🌿</span>
+                  <div><strong>Desayuno campestre</strong><p>Pan de masa madre, miel de ulmo, queso de oveja, frutas orgánicas y jugo natural</p></div>
+                </div>
+                <div class="meal-item">
+                  <span class="meal-icon">🍗</span>
+                  <div><strong>Almuerzo orgánico</strong><p>Empanadas de horno, pollo al disco con verduras de huerta, ensalada de quinoa, kuchen de manzana</p></div>
+                </div>
+                <div class="meal-item">
+                  <span class="meal-icon">🍇</span>
+                  <div><strong>Degustación</strong><p>Carignan Old Vines, Malbec Reserva y blend biodinámico con aceitunas curadas</p></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-form">
+            <p class="form-title">✦ Reserva tu entrada</p>
+            <form onsubmit="submitForm(event, this)" novalidate>
+              <div class="form-grid">
+                <div class="form-group full">
+                  <label>Nombre completo</label>
+                  <input type="text" placeholder="Ej: Diego Morales" required />
+                </div>
+                <div class="form-group">
+                  <label>RUT</label>
+                  <input type="text" placeholder="12.345.678-9" required />
+                </div>
+                <div class="form-group">
+                  <label>Teléfono</label>
+                  <input type="tel" placeholder="+56 9 XXXX XXXX" required />
+                </div>
+                <div class="form-group full">
+                  <label>Correo electrónico</label>
+                  <input type="email" placeholder="correo@ejemplo.com" required />
+                </div>
+                <div class="form-group full">
+                  <label>Fecha y horario disponible</label>
+                  <select class="fecha-tour" data-tour="gillmore" required>
+                    <option value="" disabled selected>Cargando fechas…</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="btn-reserve">Reservar ahora</button>
+            </form>
+            <div class="form-duplicate">
+              <div class="duplicate-icon">⚠️</div>
+              <p>Ya tienes una reserva agendada en <strong class="duplicate-tour-name"></strong></p>
+              <p class="duplicate-info">📅 <span class="duplicate-date"></span></p>
+              <p class="duplicate-info">🪪 RUT: <span class="duplicate-rut"></span></p>
+              <p class="duplicate-hint">Cada persona solo puede reservar un tour a la vez. Si deseas cambiar tu reserva, contáctanos.</p>
+            </div>
+            <div class="form-success"><p>🍷 ¡Reserva confirmada! Te enviaremos los detalles a tu correo.</p></div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE STRIP ── -->
+  <section id="experience">
+    <span class="section-label" style="color:var(--gold-light);">Por qué elegirnos</span>
+    <h2 class="section-title">Una experiencia <em>inolvidable</em></h2>
+    <div class="gold-rule"></div>
+    <div class="exp-grid">
+      <div class="exp-item">
+        <span class="exp-icon">🍇</span>
+        <span class="exp-num">6</span>
+        <p class="exp-label">Valles únicos</p>
+      </div>
+      <div class="exp-item">
+        <span class="exp-icon">🏅</span>
+        <span class="exp-num">+30</span>
+        <p class="exp-label">Bodegas premium</p>
+      </div>
+      <div class="exp-item">
+        <span class="exp-icon">👥</span>
+        <span class="exp-num">+12k</span>
+        <p class="exp-label">Viajeros felices</p>
+      </div>
+      <div class="exp-item">
+        <span class="exp-icon">⭐</span>
+        <span class="exp-num">4.9</span>
+        <p class="exp-label">Calificación promedio</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer id="contacto">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <p class="footer-brand-name">🍷 ViñedosChile</p>
+        <p class="footer-brand-desc">Conectamos a los amantes del vino con los mejores viñedos de Chile, ofreciendo experiencias únicas de enoturismo en los valles más emblemáticos del país.</p>
+        <nav class="social-links" aria-label="Redes sociales">
+          <a href="#" class="social-link" aria-label="Facebook" title="Facebook">f</a>
+          <a href="#" class="social-link" aria-label="Instagram" title="Instagram">ig</a>
+          <a href="#" class="social-link" aria-label="Twitter / X" title="X">𝕏</a>
+          <a href="#" class="social-link" aria-label="YouTube" title="YouTube">▶</a>
+          <a href="#" class="social-link" aria-label="TikTok" title="TikTok">tk</a>
+        </nav>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#tours">Tours disponibles</a></li>
+          <li><a href="#experience">Nuestra experiencia</a></li>
+          <li><a href="#contacto">Contáctenos</a></li>
+          <li><a href="#">Blog del vino</a></li>
+          <li><a href="#">Grupos & Empresas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#terminos">Términos y condiciones</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+          <li><a href="#">Política de reembolsos</a></li>
+          <li><a href="#">Aviso de cookies</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Contáctenos -->
+    <address class="footer-contact">
+      <div class="contact-item">
+        <span class="contact-icon">📍</span>
+        <div class="contact-text">
+          <strong>Dirección</strong>
+          <p>Av. Providencia 1234, Of. 501<br>Santiago, Chile</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="contact-icon">📞</span>
+        <div class="contact-text">
+          <strong>Teléfono</strong>
+          <p>+56 2 2345 6789<br>Lun–Vie 9:00–18:00</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="contact-icon">✉️</span>
+        <div class="contact-text">
+          <strong>Correo</strong>
+          <p>reservas@vinedoschile.cl<br>info@vinedoschile.cl</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="contact-icon">💬</span>
+        <div class="contact-text">
+          <strong>WhatsApp</strong>
+          <p>+56 9 8765 4321<br>Atención inmediata</p>
+        </div>
+      </div>
+    </address>
+
+    <!-- Términos y Condiciones -->
+    <div class="footer-terms" id="terminos">
+      <div class="footer-terms-inner">
+        <h4>Términos y Condiciones</h4>
+        <p><strong>1. Reservas:</strong> Toda reserva quedará confirmada una vez recibido el pago del 50% del valor del tour. El saldo restante deberá cancelarse 48 horas antes de la fecha del tour.</p>
+        <p><strong>2. Cancelaciones:</strong> Las cancelaciones realizadas con más de 7 días de anticipación tendrán reembolso completo. Entre 3 y 7 días, se reembolsará el 50%. Con menos de 72 horas, no habrá reembolso salvo causa de fuerza mayor debidamente acreditada.</p>
+        <p><strong>3. Edad mínima:</strong> Los tours incluyen degustación de vino para mayores de 18 años. Los menores de edad pueden participar en las visitas sin acceso a cata.</p>
+        <p><strong>4. Responsabilidad:</strong> ViñedosChile actúa como intermediario entre el viajero y las bodegas. No nos hacemos responsables por incidentes ocurridos durante las actividades en los viñedos.</p>
+        <p><strong>5. Protección de datos:</strong> Los datos personales ingresados en los formularios de reserva serán tratados conforme a la Ley N° 19.628 de Protección de la Vida Privada de Chile, siendo utilizados exclusivamente para gestionar su reserva y enviarle información relevante.</p>
+        <p><strong>6. Modificaciones:</strong> ViñedosChile se reserva el derecho de modificar itinerarios por razones climáticas o de fuerza mayor, ofreciendo alternativas equivalentes sin costo adicional.</p>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <p>© 2025 ViñedosChile SpA · Todos los derechos reservados · RUT: 76.543.210-8 ·
+        <a href="#terminos">Términos</a> · <a href="#">Privacidad</a> ·
+        Diseñado con 🍷 en Chile
+      </p>
+    </div>
+  </footer>
+
+  <!-- ── BOTÓN VOLVER AL INICIO ── -->
+  <button id="btn-top" aria-label="Volver al inicio" title="Volver al inicio" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <svg viewBox="0 0 24 24"><path d="M12 4l-8 8h5v8h6v-8h5z"/></svg>
+  </button>
+
+  <script src="main.js"></script>
+</body>
+</html>
